@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chinnari Durga Prasad — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Portfolio of Chinnari Durga Prasad — Aspiring Full Stack & AI Engineer. Projects: FoodPrint, EduScope, GenWise, DreamRoute.">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#">CDP</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn" href="resume.pdf" download>Download Resume</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-left">
+        <h1>Hi, I'm <span class="accent">Chinnari Durga Prasad</span></h1>
+        <h2 class="role">Aspiring Full Stack & AI Engineer — <span id="typed"></span></h2>
+        <p class="lead">I design responsive web experiences and build intelligent systems. Currently showcasing four signature projects that demonstrate full-stack development and creative UI: FoodPrint, EduScope, GenWise, and DreamRoute.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn" href="https://github.com/prasadchinnari" target="_blank" rel="noopener">Visit GitHub</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="mockup">
+          <div class="screen">Portfolio Preview</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h3 class="section-title">About Me</h3>
+      <div class="about-grid">
+        <p>I’m a driven developer focused on building clean, performant full-stack solutions and experimenting with AI-driven features. I thrive on transforming ideas into polished products — from backend APIs and databases to frontend visuals and UX.</p>
+        <ul>
+          <li><strong>Location:</strong> Pithapuram, India</li>
+          <li><strong>Email:</strong> <a href="mailto:prasadchinnari2@gmail.com">prasadchinnari2@gmail.com</a></li>
+          <li><strong>Phone:</strong> 8866766774</li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/chinnari-durga-prasad-82b701217/" target="_blank">chinnari-durga-prasad</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/prasadchinnari" target="_blank">prasadchinnari</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h3 class="section-title">Signature Projects</h3>
+      <div class="projects-grid">
+        <!-- Project Card -->
+        <article class="card">
+          <div class="card-media">FoodPrint</div>
+          <div class="card-content">
+            <h4>FoodPrint</h4>
+            <p>Food discovery & recipe platform with personalized recommendations and search filters.</p>
+            <div class="card-actions">
+              <a class="btn" href="https://github.com/prasadchinnari/FoodPrint" target="_blank">GitHub</a>
+              <a class="btn" href="#" onclick="openDemo('https://prasadchinnari.github.io/FoodPrint')">View Live</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">EduScope</div>
+          <div class="card-content">
+            <h4>EduScope</h4>
+            <p>An education guidance platform that helps 10th-grade students choose courses and map career paths.</p>
+            <div class="card-actions">
+              <a class="btn" href="https://github.com/prasadchinnari/EduScope" target="_blank">GitHub</a>
+              <a class="btn" href="#" onclick="openDemo('https://prasadchinnari.github.io/EduScope')">View Live</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">GenWise</div>
+          <div class="card-content">
+            <h4>GenWise</h4>
+            <p>An intelligent content generator that assists users in producing context-aware drafts and creative text.</p>
+            <div class="card-actions">
+              <a class="btn" href="https://github.com/prasadchinnari/GenWise" target="_blank">GitHub</a>
+              <a class="btn" href="#" onclick="openDemo('https://prasadchinnari.github.io/GenWise')">View Live</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">DreamRoute</div>
+          <div class="card-content">
+            <h4>DreamRoute</h4>
+            <p>A cinematic, responsive travel experience with immersive visuals and atmospheric soundscapes.</p>
+            <div class="card-actions">
+              <a class="btn" href="https://github.com/prasadchinnari/DreamRoute" target="_blank">GitHub</a>
+              <a class="btn" href="#" onclick="openDemo('https://prasadchinnari.github.io/DreamRoute')">View Live</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h3 class="section-title">Contact</h3>
+      <div class="contact-grid">
+        <div>
+          <p>Interested in collaborating or checking details about my projects? Drop me a message — I reply quickly.</p>
+          <p><strong>Email:</strong> <a href="mailto:prasadchinnari2@gmail.com">prasadchinnari2@gmail.com</a></p>
+          <p><strong>Phone:</strong> 8866766774</p>
+          <div class="socials">
+            <a href="https://github.com/prasadchinnari" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/chinnari-durga-prasad-82b701217/" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="submitForm(event)">
+          <label>
+            <span>Your name</span>
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Chinnari Durga Prasad — Aspiring Full Stack & AI Engineer</p>
+    </div>
+  </footer>
+
+  <!-- Floating contact -->
+  <div class="floating">
+    <a href="mailto:prasadchinnari2@gmail.com" title="Email">✉️</a>
+    <a href="https://wa.me/918866766774" title="WhatsApp" target="_blank">💬</a>
+    <a href="https://github.com/prasadchinnari" title="GitHub" target="_blank">🐙</a>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
